@@ -1,0 +1,12 @@
+# Sonicware firmware updates are copyrighted and not redistributed here: download them into firmware/.
+firmware/*
+!firmware/README.md
+# Built images
+*.bin
+/work
+# Self-built tic6x toolchain: rebuild with toolchain/build_tic6x_binutils.sh
+/binutils-build
+/tic6x
+__pycache__/
+*.pyc
+.DS_Store
